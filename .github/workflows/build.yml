@@ -75,7 +75,7 @@ jobs:
           cd ..
 
           # 修复 rpc.vala：0001 patch 的 getRpcStr 函数定义没打上（17.31.1 上下文变了），手动补
-          cd subprojects/frida-core
+          cd frida/subprojects/frida-core
           python3 - <<'PYEOF'
           path = "lib/base/rpc.vala"
           with open(path) as f:
@@ -96,7 +96,7 @@ jobs:
           else:
               print("getRpcStr 已存在，跳过")
           PYEOF
-          cd ../..
+          cd ../../..
 
           # 只编 arm64
           mkdir -p build-android-arm64
