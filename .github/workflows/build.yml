@@ -80,7 +80,7 @@ jobs:
           path = "lib/base/rpc.vala"
           with open(path) as f:
               content = f.read()
-          if "getRpcStr" not in content:
+          if "public string getRpcStr" not in content:
               func = ('\t\tpublic string getRpcStr (bool quote) {\n'
                       '\t\t\tstring result = (string) GLib.Base64.decode ((string) GLib.Base64.decode ("Wm5KcFpHRTZjbkJq"));\n'
                       '\t\t\tif (quote) {\n'
